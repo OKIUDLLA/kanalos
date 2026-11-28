@@ -1,0 +1,16 @@
+{
+  "name": "kanalos",
+  "owner": {
+    "name": "KanálOS"
+  },
+  "metadata": {
+    "description": "Česká sada skillů pro YouTube tvůrce v Claude."
+  },
+  "plugins": [
+    {
+      "name": "kanalos",
+      "source": "./",
+      "description": "15 českých skillů pro YouTube tvůrce – od virálního výzkumu po upload."
+    }
+  ]
+}

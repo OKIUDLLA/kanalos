@@ -1,0 +1,9 @@
+{
+  "name": "kanalos",
+  "version": "0.1.0",
+  "description": "KanálOS – operační systém pro YouTube kanál v Claude. 15 českých skillů: výzkum virálních videí na reálných datech, skripty, názvy a thumbnaily, retence, střih, shorts, publikace, komentáře, plán, audit, analytika, sponzoři a celý workflow od nápadu po upload.",
+  "author": {
+    "name": "KanálOS"
+  },
+  "keywords": ["youtube", "creator", "cestina", "obsah", "video", "shorts"]
+}
