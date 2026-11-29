@@ -4,8 +4,8 @@
 
 | Skill | Co dělá |
 |---|---|
-| `/yt-start` | Založí bibli kanálu – nika, publikum, hlas, pilíře, cíle |
-| `/yt-viral` | Najde videa, která ve tvé nice vybouchla (**reálná data**, outlier skóre), rozebere je a vymyslí nápady tvým stylem |
+| `/yt-start` | Založí bibli kanálu – téma, publikum, hlas, pilíře, cíle |
+| `/yt-viral` | Najde videa, která se ve tvém tématu chytla (**reálná data**, outlier skóre), rozebere je a vymyslí nápady tvým stylem |
 | `/yt-script` | Skript s hookem podle 25 vzorců, re-hooky, CTA |
 | `/yt-package` | Názvy + thumbnaily, které k sobě sedí, zadání pro grafika, A/B test |
 | `/yt-retention` | Najde místa, kde diváci odejdou, a opraví je |

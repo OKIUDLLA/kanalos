@@ -6,7 +6,7 @@ description: Monetizace kanálu mimo AdSense – media kit, ceník spoluprací, 
 # yt-sponsor – kanál, který vydělává
 
 ## Vstupy
-`kanal/KANAL.md` (publikum, nika, cíle), čísla kanálu (`/yt-audit` nebo YouTube Studio: odběratelé, medián zhlédnutí za 30 dní, demografie, země), dosavadní spolupráce.
+`kanal/KANAL.md` (publikum, téma, cíle), čísla kanálu (`/yt-audit` nebo YouTube Studio: odběratelé, medián zhlédnutí za 30 dní, demografie, země), dosavadní spolupráce.
 
 ## 1. Monetizační mapa
 Seřaď možnosti podle fáze kanálu:
@@ -19,7 +19,7 @@ Seřaď možnosti podle fáze kanálu:
 U nik s B2B publikem (byznys, AI, finance, nástroje) je **jeden zákazník služby často víc než rok AdSense** – zvaž to jako hlavní model.
 
 ## 2. Ceník (orientační výpočet)
-- Integrace 60–90 s v long-formu: **CPM sponzora × očekávaná zhlédnutí za 30 dní / 1000**. Pro CZ/SK počítej orientačně 300–1 000 Kč CPM podle niky (B2B/finance výš, zábava níž); ověř na trhu a uprav.
+- Integrace 60–90 s v long-formu: **CPM sponzora × očekávaná zhlédnutí za 30 dní / 1000**. Pro CZ/SK počítej orientačně 300–1 000 Kč CPM podle oboru (B2B/finance výš, zábava níž); ověř na trhu a uprav.
 - Dedikované video: 2–3× integrace.
 - Short/Reel: 30–50 % integrace.
 - Balíček (3 videa + shorts) se slevou 15–20 %.
@@ -30,7 +30,7 @@ Kdo jsi (2 věty) · publikum (věk, pohlaví, země, zájmy – z YouTube Studi
 Vygeneruj jako `kanal/media-kit.md` (lze převést do PDF).
 
 ## 4. Koho oslovit
-Navrhni 15–20 značek: produkty, které publikum už používá nebo potřebuje, čeští/slovenští hráči v nice, nástroje, kterými kanál prochází. U každé: proč se hodí, koho tam hledat (marketing/partnerships), jak ukázat hodnotu.
+Navrhni 15–20 značek: produkty, které publikum už používá nebo potřebuje, čeští/slovenští hráči v oboru, nástroje, kterými kanál prochází. U každé: proč se hodí, koho tam hledat (marketing/partnerships), jak ukázat hodnotu.
 
 ## 5. Oslovovací e-mail
 Krátký (≤ 120 slov): proč právě oni → konkrétní nápad na integraci → 1 číslo o publiku → jednoduchá výzva („pošlu media kit?“). Napiš 2 varianty a follow-up po 7 dnech.

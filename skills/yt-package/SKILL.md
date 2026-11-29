@@ -21,7 +21,7 @@ Divák se rozhoduje za ~1 s. Název a thumbnail **neopakují totéž** – thumb
 3. **Vyber top 3** a ke každému navrhni **thumbnail koncept** podle `references/thumbnaily.md`:
    - hlavní prvek (tvář + emoce / objekt / před-po),
    - text na thumbnailu ≤ 4 slova, **jiný** než název,
-   - barvy a kontrast vůči YouTube (bílé/tmavé UI) a vůči konkurenci v nice,
+   - barvy a kontrast vůči YouTube (bílé/tmavé UI) a vůči konkurenci ve tvém tématu,
    - kompozice (kde je tvář, kde text, co je vpravo dole – tam je délka videa).
 4. **Test „1 sekundy“**: popiš, co divák pochopí, když thumbnail uvidí 1 s ve velikosti palce. Pokud nic – zjednoduš.
 5. **Výstup pro výrobu:**

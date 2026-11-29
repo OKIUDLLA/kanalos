@@ -1,6 +1,6 @@
 ---
 name: yt-start
-description: Založí "bibli kanálu" (kanal/KANAL.md) – niku, publikum, styl, pilíře obsahu, konkurenci a cíle – ze které čtou všechny ostatní yt-* skilly, aby výstupy byly tvým stylem. Použij jako první krok, když uživatel zakládá YouTube kanál, chce "nastavit kanál", "onboarding", "kdo je moje publikum", nebo když jiný yt-* skill nenajde kanal/KANAL.md.
+description: Založí "bibli kanálu" (kanal/KANAL.md) – téma, publikum, styl, pilíře obsahu, konkurenci a cíle – ze které čtou všechny ostatní yt-* skilly, aby výstupy byly tvým stylem. Použij jako první krok, když uživatel zakládá YouTube kanál, chce "nastavit kanál", "onboarding", "kdo je moje publikum", nebo když jiný yt-* skill nenajde kanal/KANAL.md.
 ---
 
 # yt-start – bible kanálu

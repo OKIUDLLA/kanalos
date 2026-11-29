@@ -290,7 +290,7 @@ def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
 
-    o = sub.add_parser("outliers", help="najdi virální videa v nice")
+    o = sub.add_parser("outliers", help="najdi virální videa k tématu")
     o.add_argument("queries", nargs="+", help="vyhledávací dotazy (2–5 variant tématu)")
     o.add_argument("--limit", type=int, default=30, help="výsledků na dotaz")
     o.add_argument("--period", choices=PERIOD_SP.keys(), default="year")

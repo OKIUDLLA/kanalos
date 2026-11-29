@@ -53,7 +53,7 @@ Hook = prvních 5–30 s. Musí potvrdit klik (navázat na název/thumbnail), sl
 ### 10. Identita
 **Šablona:** „Jestli jsi {kdo} a {situace}, tohle video je pro tebe.“
 **Příklad:** „Jestli máš malou firmu a nemáš čas na marketing, tohle je pro tebe.“
-**Kdy:** úzká nika. **Past:** příliš široká identita („jestli chceš být úspěšný“).
+**Kdy:** úzce zaměřený kanál. **Past:** příliš široká identita („jestli chceš být úspěšný“).
 
 ### 11. Před / po
 **Šablona:** „Tohle bylo {před}. Tohle je {po}. Rozdíl udělala jedna věc.“

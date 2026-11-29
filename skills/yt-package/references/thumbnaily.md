@@ -12,7 +12,7 @@
 ## Pravidla
 - **3 prvky max.** Tvář, objekt, text. Víc = šum.
 - **Text ≤ 4 slova**, doplňuje název (název = co, thumbnail = emoce/výsledek).
-- **Kontrast**: světlý objekt na tmavém pozadí nebo naopak; vyhni se barvám, které v nice používá každý.
+- **Kontrast**: světlý objekt na tmavém pozadí nebo naopak; vyhni se barvám, které ve tvém tématu používá každý.
 - **Tvář**: oči viditelné, emoce přehnaná o 20 %, otočená k textu/objektu (vede pohled).
 - **Pravý dolní roh** je zakrytý délkou videa – nic tam nedávej.
 - **Konzistence**: 1–2 opakující se prvky (barva, font, rámeček), aby tě divák poznal ve feedu.

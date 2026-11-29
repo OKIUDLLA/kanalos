@@ -22,7 +22,7 @@ Bez terminálu: požádej o seznam posledních 20 videí se zhlédnutími (YouTu
 |---|---|---|
 | **Trend** | medián posledních 10 vs. starších videí | pokles > 30 % |
 | **Rozptyl** | top 5 vs. bottom 5 – co mají společného | top videa jsou z jiného tématu než většina obsahu |
-| **Nika** | drží se videa pilířů? | 4+ různých témat bez souvislosti |
+| **Téma** | drží se videa pilířů? | 4+ různých témat bez souvislosti |
 | **Balení** | názvy a thumbnaily top vs. bottom | bottom = vágní názvy, žádná konkrétnost |
 | **Hook** | přepis prvních 30 s 2 top a 2 bottom videí (`transcript --seconds 30`) | pomalý start, intro, pozdravy |
 | **Frekvence** | pravidelnost vydávání | dlouhé pauzy, nárazovost |

@@ -1,9 +1,9 @@
 ---
 name: yt-viral
-description: Virality skill – najde na YouTube videa, která ve tvé nice "vybouchla" (outliery = výrazně víc zhlédnutí než medián jejich kanálu), rozebere jejich názvy, hooky a strukturu a vymyslí z toho nápady na videa tvým stylem pro tvoje publikum. Pracuje s reálnými daty přes yt-dlp (bez API klíče). Použij, když uživatel chce nápady na videa, "co funguje v mé nice", průzkum konkurence, virální témata, outliery.
+description: Virality skill – najde na YouTube videa, která se ve tvém tématu chytla (outliery = výrazně víc zhlédnutí než medián jejich kanálu), rozebere jejich názvy, hooky a strukturu a vymyslí z toho nápady na videa tvým stylem pro tvoje publikum. Pracuje s reálnými daty přes yt-dlp (bez API klíče). Použij, když uživatel chce nápady na videa, "co funguje v mé nice", průzkum konkurence, virální témata, outliery.
 ---
 
-# yt-viral – co v tvé nice vybouchlo a proč
+# yt-viral – co se ve tvém tématu chytlo a proč
 
 Princip: **neodhaduj, co bude fungovat – najdi, co už fungovalo nad rámec velikosti kanálu.**
 Video s 50k zhlédnutí na kanálu, kde má medián 2k, je silnější signál než 500k u kanálu s mediánem 400k.
@@ -11,13 +11,13 @@ Video s 50k zhlédnutí na kanálu, kde má medián 2k, je silnější signál n
 ## Postup
 
 ### 1. Kontext
-Přečti `kanal/KANAL.md` (niku, publikum, pilíře, styl). Pokud chybí, zeptej se na niku a publikum dvěma otázkami, nebo navrhni `/yt-start`.
+Přečti `kanal/KANAL.md` (téma kanálu, publikum, pilíře, styl). Pokud chybí, zeptej se na téma a publikum dvěma otázkami, nebo navrhni `/yt-start`.
 
 ### 2. Dotazy
 Vymysli 3–5 vyhledávacích dotazů tak, jak je píše **divák**, ne tvůrce (např. „jak začít investovat“, ne „investiční vzdělávání“). Kombinuj:
-- hlavní téma niky (česky),
+- hlavní téma kanálu (česky),
 - 1–2 podtémata z pilířů,
-- 1 anglickou variantu – **jazyková arbitráž**: téma, které vybouchlo v angličtině a v češtině ho ještě nikdo pořádně neudělal, je jedna z nejlepších příležitostí.
+- 1 anglickou variantu – **jazyková arbitráž**: téma, které se chytlo v angličtině a v češtině ho ještě nikdo pořádně neudělal, je jedna z nejlepších příležitostí.
 
 ### 3. Data (Claude Code / Cowork s terminálem)
 ```bash
